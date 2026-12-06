@@ -1,0 +1,61 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="description" content="Tic Tac Toe Game">
+    <link rel="icon" href="./image/fav-icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../SnakeGame/style.css">
+    <title>TicTacToe</title>
+</head>
+<body class="loading">
+
+    <div class="loading-screen" id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">S<span>.</span></div>
+            <p>Loading TicTacToe Game...</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="score-red" id="score-red">
+            Player X
+            <div class="score-x" id="score-x">0</div>
+        </div>
+        
+        <div class="heading">Tic Tac Toe</div>
+        
+        <div class="score-blue" id="score-blue">
+            <span id="score-head">Computer</span>
+            <div class="score-o" id="score-o">0</div>
+        </div>
+    </header>
+    <main>
+        <div class="game-container">
+            <div class="tern-container">
+                <div class="tern" id="tern">Click On the Box To Start</div>
+            </div>
+            <div class="base-container">
+                <div class="box" id="box1" onclick="playTurn('box1')"></div>
+                <div class="box" id="box2" onclick="playTurn('box2')"></div>
+                <div class="box" id="box3" onclick="playTurn('box3')"></div>
+                <div class="box" id="box4" onclick="playTurn('box4')"></div>
+                <div class="box" id="box5" onclick="playTurn('box5')"></div>
+                <div class="box" id="box6" onclick="playTurn('box6')"></div>
+                <div class="box" id="box7" onclick="playTurn('box7')"></div>
+                <div class="box" id="box8" onclick="playTurn('box8')"></div>
+                <div class="box" id="box9" onclick="playTurn('box9')"></div>
+            </div>
+            <button class="cta-btn" id="reset-btn" onclick="resetBtnClick()">Reset Game</button>
+            <button class="cta-btn computer toggle" id="pwc-btn" >Computer</button>
+            <!-- Commit Try -->
+        </div>
+        <div class="winner" id="winner"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
